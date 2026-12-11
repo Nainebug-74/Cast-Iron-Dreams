@@ -1,28 +1,28 @@
 ---
 title: Cocinaware
+date: 2026-12-10
+category: Maker or Designer
 ---
 
-Location: Exclusively HEB
+* **Location:** Exclusively at H-E-B (Texas & Mexico)
+* **Era:** Modern / Current
 
-Era: Modern/Current
-
-
-
-## Cocinaware
-
-
-## Overview-
-Cocinaware is a modern cast iron that is only available at HEB retail stores. It is a signature part of their Mexican-inspired and contemporary Tex-Mex cookware, kitchen gadgets, and tableware. The signature pan collection is cast by a foundry in Columbia. When researching it is noted that the exact foundry is never named and there has been some deep diving conspiracy threads on Reddit discussing exactly what foundry makes the cookware.
+## Overview
+**Cocinaware** is a modern cookware line sold exclusively at H-E-B retail stores as part of their Mexican-inspired and contemporary Tex-Mex kitchen collection [[references]]. The signature cast iron pieces are cast by a foundry in Colombia; while H-E-B does not publicly name the exact foundry, enthusiast forums frequently discuss its manufacturing origins.
 
 ## Ownership
-As part of an exclusive line by HEB this cookware is owned and sold only by HEB and the Butts family. The stores are limited to Texas and Mexico.
+As a private-label store brand, Cocinaware is owned and distributed exclusively by H-E-B across its stores in Texas and Mexico [[references]].
 
-## Notable variations
-1. All of the Cocinaware cast iron is pre-seasoned and has a smooth finish.
-2. The new pans often have a blue/purple color caused by the intense heat used when seasoning. As you use, clean, and re-season the pan it becomes the traditional deep black associated with cast iron.
-3. Affordable pricing has made this line very popular with naturalist looking to get away from the coatings and chemicals used for most non-stick cookware. They are even more affordable then [[Lodge]].
+## Notable Variations
+1. **Factory Pre-Seasoned Finish:** All Cocinaware cast iron pieces arrive [[catagory-01/pre-seasoned-cast-iron|pre-seasoned]] and ready to cook out of the box.
+2. **Distinctive Blue/Purple New Sheen:** Brand-new pans often display a bluish-purple tint caused by high-temperature commercial seasoning ovens, gradually darkening into traditional jet-black with regular cooking and re-seasoning.
+3. **Budget-Friendly & Regional Shapes:** Priced even lower than [[category-04/Lodge|Lodge]], Cocinaware appeals to cooks avoiding synthetic nonstick coatings and features popular regional pieces like the [[category-03/griddles-and-novelty-pans|Texas-shaped cast iron pan]] [[references]].
 
 ![[cocinaware-price.png]]
 
-
 ![[texas-cornbread.png]]
+
+## Related Pages
+* [[catagory-01/pre-seasoned-cast-iron|Pre-Seasoned Cast Iron]]
+* [[category-02/modern-as-cast-pebbled|Modern As-Cast Pebbled Texture]]
+* [[category-03/griddles-and-novelty-pans|Griddles and Novelty Collectible Pans]]

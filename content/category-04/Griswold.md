@@ -1,29 +1,31 @@
 ---
 title: Griswold
+date: 2026-12-10
+category: Maker or Designer
 ---
 
+* **Location:** Erie, Pennsylvania
+* **Era:** 1865 – 1957
 
-
-
-Location: Erie, Pennsylvania
-era: 1865 -1970s
-
-# Griswold Manufacturing
-
-## Overview-
-Grisowld Manufacturing was a world renowned American maker of cast iron cookware.
- Griswold is highly prized by collectors due to it's light weight and smooth finish. The cookware has a very distinctive logo making it easy to identify. Several of the pieces are rare and highly  
- sought after and can be expensive to purchase.
+## Overview
+**Griswold Manufacturing** was a world-renowned American maker of cast iron cookware [[references]]. Griswold is highly prized by collectors due to its [[category-05/lightweight-thin-walled-iron|light weight]] and [[category-02/vintage-milled-smooth|smooth milled finish]]. The cookware features a distinctive circle-and-cross logo that makes pieces easy to identify and date, and rare sizes or variations command high collector prices.
 
 ## Griswold Ownership
-The manufacturing company was retained by the family until 1946 when it was sold to an investment company. Later that same year it was sold to [[Wagner]]. Wagner continued to manufacture Griswold products until 1957.
+The company was retained by the Griswold family until 1946, when it was sold to an investment group. Later that same year, it was acquired by [[category-04/Wagner Ware|Wagner Ware]], which continued manufacturing Griswold-branded products in Erie until the plant closed in 1957 [[references]].
 
-## The Griswold Logo
-
-1. Slanted Logo was used until the early 1920s 
-2.  A block lettering logo was used until the 1930s
-3.  In the 1940s -1957 they produced a small logo
+## The Griswold Logo Eras
+1. **Slanted Logo (Early 1900s – early 1920s):** Features italicized lettering inside the trademark cross.
+2. **Large Block Logo (1920s – 1930s):** Features bold, upright block letters inside a large circle-cross emblem.
+3. **Small Block Logo (1939 – 1957):** Features a compact circle-cross stamp paired with varied handle styles during the late era.
 
 ![[slanted-logo 2.png]]
 
-![[Block-lettering.png]]![[small-logo.png]]
+![[Block-lettering.png]]
+
+![[small-logo.png]]
+
+## Related Pages
+* [[category-04/Wagner Ware|Wagner Ware]]
+* [[catagory-01/plated-cast-iron|Plated Cast Iron (Nickel & Chrome)]]
+* [[category-02/vintage-milled-smooth|Vintage Milled and Smooth Surfaces]]
+* [[category-05/lightweight-thin-walled-iron|Lightweight Thin-Walled Cast Iron]]

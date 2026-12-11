@@ -1,24 +1,26 @@
 ---
 title: Lodge
+date: 2026-12-10
+category: Maker or Designer
 ---
 
-
-Location: Pittsburg, Tennessee
-Era: 1896 - Current day
+* **Location:** South Pittsburg, Tennessee
+* **Era:** 1896 – Present
 
 ## Overview
+Joseph Lodge partnered to establish the Blacklock foundry in 1896 [[references]]. After a 1910 fire destroyed the original plant, the company reopened nearby as **Lodge Manufacturing Co.** Lodge survived the Great Depression by diversifying beyond cookware into cast iron doorstops and novelty hardware. In the 1950s, the foundry adopted automated molding lines, and in 2002 it became the first major American cookware maker to offer [[catagory-01/pre-seasoned-cast-iron|factory pre-seasoned cast iron]] [[references]]. Today, Lodge produces traditional cast iron, [[catagory-01/enameled-cast-iron|enameled cast iron]], and carbon steel cookware.
 
-Joseph Lodge partnered with the Blacklock foundry in 1896. In 1910 after a fire destroyed the plant it reopened as Lodge Manufacturing Co. The company survived the great depression by supplementing it's cookware line by casting items such as cast iron doorstops. In the 1950s they stepped into the future with automated molding leaving the hand poured molds in the past. They became the first American company to offer foundry-seasoned cast iron in 2002. Today they offer selections in cast iron, enameled cast iron and , even carbon steel.
-
-
-## Why Lodge is collectible
-
-1. Lodge is the oldest cast iron cookware made in America. SUrviving when [[Griswold]] and [[Wagner]] could not in what can be an unpredictable economy.
-2. They have produced high volumes of cookware, keeping their pieces affordable. They can often be found at yard sales, resale shops, estate sales, and resale shops.
-3. Distinctive marks/eras : Collectors track the shifts in markings and castings, such as the three heat ring skillets produced from the 1940s - 1970s/1980s. As well as the **Made in USA** stamps from the 1960s -1970s. Branded logos were added in the 1970s0-1980s.
-4. The discontinued and specialty runs are valued for their rarity and draw focused collectors for items such as the new American Road Trip Series celebrating America's 250th birthday.
+## Why Lodge Is Collectible
+1. **Oldest Surviving American Foundry:** Lodge endured economic downturns and industry consolidation that closed [[category-04/Griswold|Griswold]] and [[category-04/Wagner Ware|Wagner Ware]].
+2. **Accessible Vintage Finds:** High production volumes mean vintage Lodge pans can still be uncovered affordably at estate sales, flea markets, and thrift shops.
+3. **Distinctive Dating Marks:** Collectors track casting shifts such as [[category-02/gate-marks-and-heat-rings|three-notch heat rings]] (1940s–1980s), *"MADE IN USA"* stamps (1960s–1970s), and the introduction of the modern egg-and-skillet logo in the late 20th century [[references]].
+4. **Limited & Commemorative Runs:** Discontinued seasonal pieces and embossed collector series—such as the *Xolo Sugar Skull Griddle* and the *American Road Trip Series* celebrating America's 250th anniversary—draw active thematic collectors [[references]].
 
 ![[texas-pan.png]]
 
-
 ![[sugar-skull-lodge.png]]
+
+## Related Pages
+* [[catagory-01/pre-seasoned-cast-iron|Pre-Seasoned Cast Iron]]
+* [[category-02/modern-as-cast-pebbled|Modern As-Cast Pebbled Texture]]
+* [[category-03/griddles-and-novelty-pans|Griddles and Novelty Collectible Pans]]
